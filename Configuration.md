@@ -134,7 +134,7 @@ developmentWhitelist: {
 
 The name associated with the wallet address will be used for moderators to display names instead of addresses of other moderators.
 
-The used Whitelist depends on environment variables, see Environment Variables page.
+The used Whitelist depends on environment variables, see [[Environment-Variables]] page.
 
 ### GnosisDB
 To utilize a different instance of GnosisDB instead of our public one, set `host<Env>` variables, namely `hostDev`, `hostProd` (there is no key for staging - it will use `hostProd`)
