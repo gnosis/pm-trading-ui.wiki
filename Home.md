@@ -2,6 +2,8 @@ Welcome to wiki for the [Gnosis](https://gnosis.pm) Management Interface!
 
 This is the generic configurable version of the Gnosis Prediction Market Trading Interface. It can be configured to suit different kinds of prediction market versions. (e.g. Tournaments and Trading Interfaces)
 
+These configuration settings can be found and modified in `src/config.json`.
+
 ## Tournaments
 See here for configuration settings: [[Tournament-Mode]]
 
