@@ -16,7 +16,13 @@ Production Environment | `production` | `production`
 If you require dynamic or secret variables inside your configurations, you can define `--env` variables that should be passed to webpack that will be used when building, you can use these to overwrite the loaded configuration.
 
 Examples:
+With a custom gnosisdb host that was determined dynamically or should not be exposed in your source control:
+
 `webpack -p --config webpack.config.prod.js --env.GNOSIS_CONFIG.gnosisdb.host=secrethost`
+
+
+With a custom gnosisdb and a custom collateralToken:
+
 `webpack -p --config webpack.config.prod.js --env.GNOSIS_CONFIG.gnosisdb.host=secrethost --env.GNOSIS_INTERFACE.collateralToken.address=0x123`
 
 See here for all configuration entries: [[Configuration]]
