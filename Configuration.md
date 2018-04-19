@@ -5,7 +5,7 @@ Inside the `/config/environments` folder you can find all different environments
 *Don't make changes to `config/config.json` or `config/interface.config.json`, instead create your own environments and pass `GNOSIS_ENV` as an env variable to set the environment that should be used.*
 
 ## App Config
-Inside the `config.json` you set configuration variables for the application, like the gnosis connection and which markets you allow:
+Inside the `config.json` you set configuration variables for the application, like the gnosis connection and which market creators you allow on your platform:
 
 ### `gnosisdb`
 Defines which connection should be used to communicate with GnosisDB. You only need *Read Access* to use the Database with the the management interface, as it's only purpose is to synchronize previous blocks of interactions with prediction markets, with the interface.
