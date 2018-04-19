@@ -1,4 +1,4 @@
-# Defining `NODE_ENV` and `GNOSIS_ENV`
+### Defining `NODE_ENV` and `GNOSIS_ENV`
 
 These are the only required variables that are needed to setup the interface.
 
@@ -11,7 +11,7 @@ Development Environment | `development` | `development`
 Staging Environment | `production` | `staging`
 Production Environment | `production` | `production`
 
-# Overwriting configuration entries using `GNOSIS_CONFIG` and `GNOSIS_INTERFACE`
+### Overwriting configuration entries using `GNOSIS_CONFIG` and `GNOSIS_INTERFACE`
 
 If you require dynamic or secret variables inside your configurations, you can define `--env` variables that should be passed to webpack that will be used when building, you can use these to overwrite the loaded configuration.
 
