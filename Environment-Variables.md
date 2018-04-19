@@ -1,18 +1,23 @@
-## Build System
-We're using Travis-CI to build the Gnosis Management Interface, as such several travis-ci specific env-variables are expected:
+# Defining `NODE_ENV` and `GNOSIS_ENV`
 
-* `BUILD_NUMBER` - incremental number to be able to discard older versions localStorage
-* `TRAVIS_BRANCH` - passes the git branch from which the build was triggered, passing `release/.*` or `master` results in _production_ builds, while everything else will automatically build as _development_ builds. Furthermore indicates the branch which whitelist to use:
-  * `release/.*` will use production whitelist
-  * `master` will use staging whitelist
-  * anything else will use development whitelist
+These are the only required variables that are needed to setup the interface.
 
-To alter these settings, take a look at `webpack.config.dev.js` or `webpack.config.prod.js`
+Without these env-variables the interface starts in local-dev mode.
 
-## Configuration via Env Variables
-* `GNOSISDB_URL` - complete url to the GnosisDB you want to use
-* `ETHEREUM_URL` - complete url to Ethereum Network/Node you want to use
+Desired Environment|`NODE_ENV`|`GNOSIS_ENV`
+-------------------|----------|------------
+Local Development | _None_ or `development` | _None_ or `local`
+Development Environment | `development` | `development`
+Staging Environment | `production` | `staging`
+Production Environment | `production` | `production`
 
-## Integrations
-* `INTERCOM_ID` - pass intercom client id, activates our [intercom integration](https://www.intercom.com/) (used for Olympia)
-* `RAVEN_ID` - pass sentry.io client id, actives our [sentry.io integration](https://www.sentry.io./)
+# Overwriting configuration entries using `GNOSIS_CONFIG` and `GNOSIS_INTERFACE`
+
+If you require dynamic or secret variables inside your configurations, you can define `--env` variables that should be passed to webpack that will be used when building, you can use these to overwrite the loaded configuration.
+
+Examples:
+`webpack -p --config webpack.config.prod.js --env.GNOSIS_CONFIG.gnosisdb.host=secrethost`
+`webpack -p --config webpack.config.prod.js --env.GNOSIS_CONFIG.gnosisdb.host=secrethost --env.GNOSIS_INTERFACE.collateralToken.address=0x123`
+
+See here for all configuration entries: [[Configuration]]
+
