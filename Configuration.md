@@ -22,7 +22,7 @@ Defines which connection should be used to communicate with GnosisDB. You only n
 ```
 
 ### `ethereum`
-Defines the Ethereum Node that should be used for all providers (Metamask, Parity, etc). This basically defines the network you want to use.
+Defines the Ethereum Node that should be used for all providers (Metamask, uPort, etc). This basically defines the network you want to use.
 ```
 {
   ...
@@ -79,7 +79,7 @@ Defines tournament settings and enables/disables the tournament mode.
   }
 }
 ```
-- `tournament.registration.contractAddress` refers to the registration contract that should be used, when the user uses a provider (Metamask, Parity) without user verification. This Contract will pair users from your tournaments network with their mainnet addresses, providing a layer of verification.
+- `tournament.registration.contractAddress` refers to the registration contract that should be used, when the user uses a provider (Metamask, Hardware Wallets) without user verification. This Contract will pair users from your tournaments network with their mainnet addresses, providing a layer of verification.
 
 ### `collateralToken`
 Defines the ERC20 token that should be used for the platform. *Please note that gas payments are still in ETH (unwrapped) and will be required by your users to interact with the platform*
