@@ -48,7 +48,7 @@ Whitelist defines which accounts you want to allow as market creators. We curren
 ```
 
 ## Interface Config
-The configure different features and to enable the tournament mode, you need to configure the interface config based upon `/config/config.interface.json`
+To configure different features and to enable the tournament mode, you need to configure the interface config based upon `/config/config.interface.json`
 
 ### `logo`
 Defines the logos used in the interface.
