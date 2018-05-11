@@ -1,14 +1,14 @@
 # Configuring the Interface
 
-Inside the `/config/environments` folder you can find all different environments that can be built with the gnosis-management interface. You can easily add your own here, which will be merged with the base configurations (`/config/config.json`, `/config/interface.config.json`).
+Inside the `/config/environments` folder you can find all different environments that can be built with the pm-trading-ui. You can easily add your own here, which will be merged with the base configurations (`/config/config.json`, `/config/interface.config.json`).
 
 *Don't make changes to `config/config.json` or `config/interface.config.json`, instead create your own environments and pass `GNOSIS_ENV` as an env variable to set the environment that should be used.*
 
 ## App Config
 Inside the `config.json` you set configuration variables for the application, like the gnosis connection and which market creators you allow on your platform:
 
-### `gnosisdb`
-Defines which connection should be used to communicate with GnosisDB. You only need *Read Access* to use the Database with the the management interface, as it's only purpose is to synchronize previous blocks of interactions with prediction markets, with the interface.
+### `pm-trading-db`
+Defines which connection should be used to communicate with the PM-Trading-DB. You only need *Read Access* to use the Database with the the management interface, as it's only purpose is to synchronize previous blocks of interactions with prediction markets, with the interface.
 ```
 {
   ...
@@ -120,7 +120,7 @@ Defines the provider settings and allows setting custom options for each of the 
 Please see [https://uport.me](https://uport.me) for me information regarding uPort.
 
 ### `scoreboard`
-The scoreboard shows users in a competition style layout on who has the best predictions. This needs to be setup with GnosisDB.
+The scoreboard shows users in a competition style layout on who has the best predictions. This needs to be setup with PM-Trading-DB.
 ```
 {
   ...
