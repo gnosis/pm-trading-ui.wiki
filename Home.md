@@ -1,4 +1,4 @@
-Welcome to wiki for the [Gnosis](https://gnosis.pm) Management Interface!
+Welcome to wiki for the [Gnosis](https://gnosis.pm) Prediction Market Trading UI!
 
 This is the generic configurable version of the Gnosis Prediction Market Trading Interface. It can be configured to suit different kinds of prediction market versions (e.g. Tournaments and Trading Interfaces).
 
