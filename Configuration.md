@@ -47,6 +47,16 @@ Whitelist defines which accounts you want to allow as market creators. We curren
 }
 ```
 
+### `hiddenMarkets`
+hiddenMarkets allows you to provide an array of market's addresses you want to hide.
+```
+{
+  ...
+  "hiddenMarkets": ["0x9e1008ff1b30b871701e5527fc4efe339cf96abc", "0x23effcde33bd3100ca038f56ccda0a0c695439da"]
+  ...
+}
+```
+
 ## Interface Config
 To configure different features and to enable the tournament mode, you need to configure the interface config based upon `/config/config.interface.json`
 
