@@ -48,7 +48,7 @@ Whitelist defines which accounts you want to allow as market creators. We curren
 ```
 
 ### `hiddenMarkets`
-hiddenMarkets allows you to provide an array of market's addresses you want to hide.
+hiddenMarkets allows you to provide an array of markets' addresses you want to hide. Markets' addresses should be in lower case.
 ```
 {
   ...
