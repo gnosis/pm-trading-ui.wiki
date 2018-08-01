@@ -1,5 +1,7 @@
 Welcome to wiki for the [Gnosis](https://gnosis.pm) Prediction Market Trading UI!
 
+# This documentation refers to latest stable version of trading UI, which can be found here: https://github.com/gnosis/pm-trading-ui/tree/stable-0.3.3
+
 This is the generic configurable version of the Gnosis Prediction Market Trading Interface. It can be configured to suit different kinds of prediction market versions (e.g. Tournaments and Trading Interfaces).
 
 These configuration settings can be found and modified in `/config`. They are structured for different environments, in our case, these are `development`, `staging`, `production` and the same 3 for our Gnosis Olympia Tournament, inside `/config/olympia`. Documentation about every variable can be found in [[Configuration]].
