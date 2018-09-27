@@ -1,4 +1,5 @@
 # This documentation refers to latest stable version of trading UI, which can be found here: https://github.com/gnosis/pm-trading-ui/tree/stable-0.3.3
+# Read the new documentation for >0.3.3 here: https://gnosis-apollo.readthedocs.io/en/latest/
 
 Welcome to wiki for the [Gnosis](https://gnosis.pm) Prediction Market Trading UI!
 
